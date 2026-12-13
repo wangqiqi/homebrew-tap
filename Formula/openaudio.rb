@@ -7,10 +7,10 @@
 class Openaudio < Formula
   desc "OpenCV-style C++17 speech/audio library (in-tree dsp, stable C API)"
   homepage "https://github.com/wangqiqi/OpenAudio"
-  url "https://github.com/wangqiqi/OpenAudio/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "226d2aa630baf819cf5e537383e59ae2bfb635b3de6c177f26c64c3c12b2febf"
+  url "https://github.com/wangqiqi/OpenAudio/archive/refs/tags/v1.8.1.tar.gz"
+  sha256 "5ad6d3d2474179893cdc35d83b3f6b9c6ffe3523b5445fb81cf88afea9693777"
   license "MIT"
-  version "1.8.0"
+  version "1.8.1"
 
   depends_on "cmake" => :build
 
